@@ -1,0 +1,10 @@
+D:\kpp\kpp9_dod\bin\Debug\kpp9_dod.exe.config
+D:\kpp\kpp9_dod\bin\Debug\kpp9_dod.exe
+D:\kpp\kpp9_dod\bin\Debug\kpp9_dod.pdb
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.csproj.AssemblyReference.cache
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.Form1.resources
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.Properties.Resources.resources
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.csproj.GenerateResource.cache
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.csproj.CoreCompileInputs.cache
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.exe
+D:\kpp\kpp9_dod\obj\Debug\kpp9_dod.pdb
